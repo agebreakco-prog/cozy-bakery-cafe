@@ -1,0 +1,10 @@
+{{ partial:page_header title="Gallery" intro="A peek behind the counter." }}
+<div class="mx-auto max-w-6xl px-5 mt-10 grid gap-4 grid-cols-2 md:grid-cols-3">
+  {{ collection:gallery sort="title:asc" }}
+    <figure class="rounded-2xl overflow-hidden border border-line bg-white">
+      {{ if image }}{{ image }}<img src="{{ glide:url width="700" }}" alt="{{ alt ?? caption }}" class="w-full aspect-square object-cover">{{ /image }}
+      {{ else }}<div class="aspect-square bg-soft"></div>{{ /if }}
+      <figcaption class="p-3 text-sm text-muted">{{ caption }}</figcaption>
+    </figure>
+  {{ /collection:gallery }}
+</div>

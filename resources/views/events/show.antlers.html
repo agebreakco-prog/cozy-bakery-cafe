@@ -1,0 +1,7 @@
+{{ partial:page_header }}
+<article class="mx-auto max-w-3xl px-5 mt-10 prose-site">
+  <p class="text-accent">{{ date format="l j F Y, H:i" }}</p>
+  <p class="text-muted">{{ location }} - {{ price }}</p>
+  {{ content | markdown }}
+  <p><a href="/contact" class="btn">Book a place</a></p>
+</article>

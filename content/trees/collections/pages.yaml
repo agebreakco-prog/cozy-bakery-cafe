@@ -1,0 +1,13 @@
+tree:
+  -
+    entry: pag-home
+  -
+    entry: pag-menu
+  -
+    entry: pag-events
+  -
+    entry: pag-gallery
+  -
+    entry: pag-about
+  -
+    entry: pag-contact

@@ -1,0 +1,42 @@
+<section class="bg-soft">
+  <div class="mx-auto max-w-6xl px-5 py-20 md:py-28 grid md:grid-cols-2 gap-10 items-center">
+    <div>
+      <p class="text-sm uppercase tracking-widest text-accent">Baked fresh daily</p>
+      <h1 class="mt-3 font-display text-5xl md:text-6xl text-brand leading-tight">{{ settings:site_name }}</h1>
+      <p class="mt-5 text-lg text-muted max-w-md">{{ intro }}</p>
+      <div class="mt-8 flex gap-3">
+        <a href="/menu" class="btn">See the menu</a>
+        <a href="/contact" class="btn-ghost">Find us</a>
+      </div>
+      <p class="mt-6 text-sm text-muted">{{ settings:hours }}</p>
+    </div>
+    <div class="aspect-[4/3] rounded-3xl bg-accent/30 border border-line flex items-center justify-center text-muted text-sm">Hero photo</div>
+  </div>
+</section>
+
+<section class="mx-auto max-w-6xl px-5 mt-16">
+  <h2 class="font-display text-3xl text-brand">Favourites</h2>
+  <div class="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+    {{ collection:menu_items limit="4" sort="title:asc" }}
+      <a href="{{ url }}" class="block rounded-2xl border border-line bg-white p-5 hover:shadow">
+        <p class="font-display text-lg">{{ title }}</p>
+        <p class="mt-1 text-sm text-muted">{{ description }}</p>
+        <p class="mt-3 font-semibold text-brand">{{ price | format_number(2) }}</p>
+      </a>
+    {{ /collection:menu_items }}
+  </div>
+</section>
+
+<section class="mx-auto max-w-6xl px-5 mt-16">
+  <h2 class="font-display text-3xl text-brand">Coming up</h2>
+  <ul class="mt-6 divide-y divide-line border-y border-line">
+    {{ collection:events limit="3" show_future="true" sort="date:asc" }}
+      <li class="py-4 flex flex-wrap justify-between gap-2">
+        <a href="{{ url }}" class="font-semibold hover:text-brand">{{ title }}</a>
+        <span class="text-sm text-muted">{{ date format="j M Y, H:i" }} - {{ location }}</span>
+      </li>
+    {{ /collection:events }}
+  </ul>
+</section>
+
+<section class="mx-auto max-w-3xl px-5 mt-16 prose-site">{{ content | markdown }}</section>

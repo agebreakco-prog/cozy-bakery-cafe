@@ -1,0 +1,17 @@
+title: Settings
+data:
+  site_name: 'Honey & Rye Bakehouse'
+  tagline: 'Small-batch bread, pastries and good coffee, baked every morning.'
+  address: |-
+    12 Mill Lane
+    Sampletown 10000
+  email: hello@example.com
+  phone: '+00 000 000 000'
+  hours: 'Tue-Fri 7:30-17:00, Sat-Sun 8:00-15:00, closed Monday'
+  social:
+    -
+      label: Instagram
+      url: 'https://instagram.com/example'
+    -
+      label: Facebook
+      url: 'https://facebook.com/example'

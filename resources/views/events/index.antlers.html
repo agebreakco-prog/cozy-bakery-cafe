@@ -1,0 +1,10 @@
+{{ partial:page_header title="Events" intro="Workshops, markets and tastings." }}
+<div class="mx-auto max-w-4xl px-5 mt-10 grid gap-4">
+  {{ collection:events sort="date:asc" show_future="true" }}
+    <a href="{{ url }}" class="rounded-xl border border-line bg-white p-5 hover:shadow">
+      <p class="text-sm text-accent">{{ date format="D j M Y, H:i" }}</p>
+      <p class="font-display text-xl mt-1">{{ title }}</p>
+      <p class="text-sm text-muted">{{ location }} - {{ price }}</p>
+    </a>
+  {{ /collection:events }}
+</div>

@@ -1,0 +1,25 @@
+tree:
+  -
+    id: nav-0
+    title: Home
+    url: /
+  -
+    id: nav-1
+    title: Menu
+    url: /menu
+  -
+    id: nav-2
+    title: Events
+    url: /events
+  -
+    id: nav-3
+    title: Gallery
+    url: /gallery
+  -
+    id: nav-4
+    title: About
+    url: /about
+  -
+    id: nav-5
+    title: Contact
+    url: /contact

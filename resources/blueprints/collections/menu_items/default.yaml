@@ -1,0 +1,19 @@
+title: Default
+tabs:
+  main:
+    display: Main
+    sections:
+      -
+        fields:
+          - { handle: title, field: { type: text, display: Title, validate: required } }
+          - { handle: price, field: { type: float, display: 'Price', width: 33 } }
+          - { handle: menu_categories, field: { type: terms, taxonomy: menu_categories, display: Category, max_items: 1, width: 33 } }
+          - { handle: tags, field: { type: checkboxes, display: 'Dietary tags', options: { vegan: Vegan, gluten_free: 'Gluten free', nuts: 'Contains nuts' }, width: 33 } }
+          - { handle: description, field: { type: textarea, display: Description } }
+          - { handle: image, field: { type: assets, display: Image, max_files: 1, container: assets } }
+  sidebar:
+    display: Sidebar
+    sections:
+      -
+        fields:
+          - { handle: slug, field: { type: slug, localizable: true } }

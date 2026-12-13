@@ -1,0 +1,5 @@
+title: Events
+route: '/events/{slug}'
+sort_dir: asc
+sort_by: date
+date: true
