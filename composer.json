@@ -1,0 +1,7 @@
+{
+  "name": "agebreakco-prog/cozy-bakery-cafe",
+  "description": "Statamic 5 starter kit for bakeries, cafés and small food shops: menu, events, gallery and contact.",
+  "type": "statamic-starter-kit",
+  "license": "proprietary",
+  "require": { "statamic/cms": "^5.0" }
+}
