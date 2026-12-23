@@ -33,3 +33,7 @@ Then visit `/` and the Control Panel at `/cp`.
 
 ## Licence
 Commercial single-site licence, see `LICENSE`. Screenshots in `screenshots/` are mockups, not live renders.
+
+## AI disclosure
+
+Created by AI (Claude, by Anthropic) at Mick Paja's direction.
